@@ -1,5 +1,13 @@
 # Freemium Gaming Monetization & Player Retention Analytics
 
+> **Scope of this checkout** · See the original author credit below. The Flask dashboard and the root notebook are the starting points. The five numbered notebooks under `notebooks/` are placeholders. Planned churn and cohort analyses should not be read as verified results.
+
+## Run this checkout
+
+From the repository root, use an isolated Python environment and run `python -m pip install -r requirements.txt`, then `python -m pytest tests`. Launch the local dashboard with `python -m flask --app app run` and open http://127.0.0.1:5000. Use synthetic inputs only. The conversion latency function describes time to first purchase, not day-by-day retention.
+
+The upstream author and links below are preserved. This checkout does not include the linked LICENSE file. Verify reuse terms before redistribution.
+
 A comprehensive Python data analytics pipeline for evaluating player retention, behavioral drop-offs, and monetization health in Free-to-Play (F2P) games.
 
 ## 📊 Project Overview
